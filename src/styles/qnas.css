@@ -1,0 +1,38 @@
+.qna-inner-content .qna-title {
+    @apply xl:text-[64px] leading-tight font-farnham-text py-10;
+}
+
+.qna-inner-content .qna-text h3,
+.qna-inner-content .qna-text h4,
+.qna-inner-content .qna-text h5,
+.qna-inner-content .qna-text h2 {
+    @apply font-farnham-text py-10 tracking-tight;
+}
+
+.qna-inner-content .qna-text h2  {
+    @apply text-[48px];
+}
+
+.qna-inner-content .qna-text p {
+    @apply text-[20px]
+}
+
+.qna-inner-content .wp-block-group {
+    @apply p-10 pb-20 bg-black place-self-center text-center text-white mt-20 rounded-xl;
+}
+
+.qna-inner-content .wp-block-group > .wp-block-group {
+    @apply mt-0 p-0;
+}
+
+.qna-inner-content .wp-block-group h3 {
+    @apply text-_3646;
+}
+
+.qna-inner-content .wp-block-group p+p {
+    margin: revert;
+}
+
+.qna-inner-content .wp-block-group .wp-element-button {
+    @apply px-10 py-2.5 bg-seekred rounded-[20px] inline-block mt-10 text-[20px];
+}

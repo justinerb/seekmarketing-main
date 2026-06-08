@@ -1,0 +1,54 @@
+/* Common Digital Section */
+.services_solutions {
+    @apply grid grid-flow-row grid-cols-1 px-0 pt-10 text-center lg:grid-cols-2 lg:grid-rows-2 lg:px-5 lg:gap-10 md:px-24 2xl:gap-8;
+}
+
+.services_solutions > .solution:not(.active) {
+    @apply h-[90px] justify-center xl:justify-start text-wrap xl:h-full cursor-pointer;
+}
+
+.services_solutions > .solution:not(.active) > div *:not(h1),
+.services_solutions > .solution:not(.active) > a {
+    @apply hidden xl:block;
+}
+
+.services_solutions > .solution:not(.active):nth-child(1) {
+    @apply bg-gray-400;
+}
+
+.services_solutions > .solution:not(.active):nth-child(2) {
+    @apply bg-slate-500;
+}
+
+.services_solutions > .solution:not(.active):nth-child(3) {
+    @apply bg-cyan-800;
+}
+
+.services_solutions > .solution:not(.active):nth-child(4) {
+    @apply bg-indigo-950;
+}
+
+.services_solutions > .solution {
+    @apply bg-seekblue xl:!bg-seekblue text-_1626 text-white p-10 w-full flex flex-col
+        xl:!justify-between xl:w-full 2xl:w-[455px] 2xl:h-full xl:cursor-auto;
+}
+
+.services_solutions > .solution h2 {
+    @apply px-10 text-_1826 md:text-_2434 lg:pb-3;
+}
+
+.services_solutions > .solution h6 {
+    @apply italic pb-7;
+}
+
+.services_solutions > .solution h6:empty {
+    @apply pb-3;
+}
+
+.services_solutions > .solution p {
+    @apply pb-5 text-left;
+}
+
+.services_solutions > .solution > a {
+    @apply pt-10 underline xl:pt-5 text-seekyellow font-farnham-text justify-self-stretch;
+}

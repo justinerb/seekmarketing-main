@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    @apply scroll-smooth
+}
+
+* {
+    font-family: Poppins, sans-serif;
+}
+
+:root {
+    --seek-container-width: 1920px;
+    --seek-nav-width: 326px;
+    --seek-content-width: 1594px;
+}
+
+.wavy-bg {
+    background-color: #000000;
+    opacity: 1;
+    background-image: repeating-radial-gradient(circle at 0 0, transparent 0, #000000 28px), repeating-linear-gradient(#13131355, #131313);
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+    width: 0;
+}
+
+.scrollable-width-0 {
+    scrollbar-width: none;
+}
+
+.nav-sub-items {
+    overflow: hidden;
+}
+
+.nav-sub-items>a {
+    width: fit-content;
+    position: relative;
+}
+
+.nav-sub-items>a::after {
+    content: '';
+    display: block;
+    height: 1px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translateX(calc(-100% + -8px));
+    transition: transform 0.3s ease-in-out;
+    @apply bg-seekblue;
+}
+
+.nav-sub-items:hover>a:after {
+    transform: translateX(0%);
+}
+
+.bounce-text {
+    animation: bounce 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(4px);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+}

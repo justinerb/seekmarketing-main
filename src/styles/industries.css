@@ -1,0 +1,104 @@
+body.industry-inner-page {
+    overscroll-behavior-y: none;
+    /*overflow: hidden; */
+    overflow-x: hidden;
+}
+
+.industry-inner-cs-logos .gatsby-image-wrapper {
+    @apply w-[97px] 1024:w-[100px] 1024:h-[unset] 1440:w-[90px] 1440:h-[unset] 3xl:w-[147px] 3xl:h-[74px]
+}
+
+#industry-inner-container .section-content a {
+    @apply underline;
+}
+
+#industry-inner-container .section-content p+p {
+    margin: revert;
+}
+
+#industry-inner-container .section-content ul {
+    @apply list-disc list-outside w-auto text-left mx-[10%] pb-[3%];
+}
+
+#industry-inner-container .section-content.faq a {
+    @apply underline;
+}
+
+#industry-inner-container div p {
+    font-family: inherit !important;
+    font-size: inherit !important;
+}
+
+/*
+#industry-inner-container div > span,
+#industry-inner-container h2 > span,
+#industry-inner-container h3 > span, 
+#industry-inner-container h4 > span,
+#industry-inner-container p > span {
+    font-family: inherit !important;
+    font-size: inherit !important;
+}*/
+
+
+/* <Content .../> */
+.inner-content-cmp>div {
+    @apply 390:h-[calc(100vh-82px)] 1366:h-screen
+}
+
+details.industries_accordion {
+    /*max-width: 60ch;*/
+    border: 1px solid #E6E7E9;
+    background: #FFF;
+    border-radius: 6px;
+
+    p {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s linear;
+    }
+
+    &[open] p {
+        padding: 10px 27px 15px 27px;
+        max-height: unset;
+    }
+
+    &[open] summary::after {
+        rotate: 0deg;
+    }
+
+    summary {
+        /* Override default "display: list-item" and position the summary text as well as the custom arrow icon */
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        /*gap: 1rem;*/
+
+        /* General styling */
+        cursor: pointer;
+        padding: 14px 27px;
+
+        /* Fallback code to hide standard marker, especially on Safari */
+        &::marker,
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            /* CSS for chevron shape from https://css-shape.com/chevron/ */
+            --shape-chevron-width: 1rem;
+            --s: calc(var(--shape-chevron-width) / 5);
+
+            /* Styling */
+            content: "";
+            aspect-ratio: 12/8;
+            background: #41474C;
+            clip-path: polygon(0 0, 0 var(--s), 50% 100%, 100% var(--s), 100% 0, 50% calc(100% - var(--s)));
+            flex-shrink: 0;
+            width: var(--shape-chevron-width);
+
+            /* Animation */
+            rotate: -90deg;
+            transition: rotate 0.35s ease;
+        }
+    }
+}

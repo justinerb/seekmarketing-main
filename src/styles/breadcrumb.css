@@ -1,0 +1,21 @@
+nav.breadcrumb {
+    @apply block w-full font-poppins py-2.5 px-5 overflow-auto;
+    font-size: 13px;
+}
+
+nav.breadcrumb > ol.breadcrumb__list {
+    @apply flex flex-row;
+}
+
+nav.breadcrumb .breadcrumb__item {
+    @apply text-nowrap;
+}
+
+nav.breadcrumb .breadcrumb__disabled {
+    @apply cursor-default text-ellipsis;
+}
+
+nav.breadcrumb .breadcrumb__separator {
+    @apply px-2 pr-3;
+}
+

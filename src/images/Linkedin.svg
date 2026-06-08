@@ -1,0 +1,28 @@
+<svg id="Group_5" data-name="Group 5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #6f7b8a;
+      }
+
+      .cls-2 {
+        font-size: 14px;
+        font-family: LastResort, '\.LastResort';
+      }
+
+      .cls-3 {
+        fill: url(#pattern);
+      }
+    </style>
+    <pattern id="pattern" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" viewBox="0 0 100 100">
+      <image width="100" height="100" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEtGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSfvu78nIGlkPSdXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQnPz4KPHg6eG1wbWV0YSB4bWxuczp4PSdhZG9iZTpuczptZXRhLyc+CjxyZGY6UkRGIHhtbG5zOnJkZj0naHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyc+CgogPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9JycKICB4bWxuczpBdHRyaWI9J2h0dHA6Ly9ucy5hdHRyaWJ1dGlvbi5jb20vYWRzLzEuMC8nPgogIDxBdHRyaWI6QWRzPgogICA8cmRmOlNlcT4KICAgIDxyZGY6bGkgcmRmOnBhcnNlVHlwZT0nUmVzb3VyY2UnPgogICAgIDxBdHRyaWI6Q3JlYXRlZD4yMDI1LTA2LTE2PC9BdHRyaWI6Q3JlYXRlZD4KICAgICA8QXR0cmliOkV4dElkPjI3ZmQ4MmQwLWUyMGUtNDUxNS1hZDA4LTMzZjMwMzYyYzM4NDwvQXR0cmliOkV4dElkPgogICAgIDxBdHRyaWI6RmJJZD41MjUyNjU5MTQxNzk1ODA8L0F0dHJpYjpGYklkPgogICAgIDxBdHRyaWI6VG91Y2hUeXBlPjI8L0F0dHJpYjpUb3VjaFR5cGU+CiAgICA8L3JkZjpsaT4KICAgPC9yZGY6U2VxPgogIDwvQXR0cmliOkFkcz4KIDwvcmRmOkRlc2NyaXB0aW9uPgoKIDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PScnCiAgeG1sbnM6ZGM9J2h0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvJz4KICA8ZGM6dGl0bGU+CiAgIDxyZGY6QWx0PgogICAgPHJkZjpsaSB4bWw6bGFuZz0neC1kZWZhdWx0Jz5VbnRpdGxlZCBkZXNpZ24gLSAyPC9yZGY6bGk+CiAgIDwvcmRmOkFsdD4KICA8L2RjOnRpdGxlPgogPC9yZGY6RGVzY3JpcHRpb24+CgogPHJkZjpEZXNjcmlwdGlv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"/>
+    </pattern>
+  </defs>
+  <g id="Social_Sidebar" data-name="Social Sidebar">
+    <g id="Facebook">
+      <circle id="Ellipse_667" data-name="Ellipse 667" class="cls-1" cx="20" cy="20" r="20"/>
+      <text id="_" data-name="" class="cls-2" transform="translate(16.311 26.238)"><tspan x="0" y="0"></tspan></text>
+    </g>
+  </g>
+  <rect id="_2" data-name="2" class="cls-3" width="26" height="26" rx="3" transform="translate(7.059 8)"/>
+</svg>

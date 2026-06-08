@@ -1,0 +1,9 @@
+import "./src/styles/global.css";
+import "./src/styles/articles.css";
+import "./src/styles/slider.css";
+import "./src/styles/services.css";
+import "./src/styles/case-studies.css";
+import "./src/styles/breadcrumb.css";
+import "./src/styles/industries.css";
+import "./src/styles/locations.css";
+import "./src/styles/qnas.css";

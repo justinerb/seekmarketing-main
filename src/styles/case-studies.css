@@ -1,0 +1,93 @@
+.case-studies {
+}
+
+.case-studies * {
+    font-family: inherit;
+    font-weight: inherit;
+}
+
+.case-studies ul {
+    @apply list-disc  !columns-1 ml-5 my-5;
+}
+
+.case-studies ul ul {
+    @apply !columns-1 list-[circle] !ml-6 !my-0;
+}
+
+.case-studies ul ul ul {
+    @apply !columns-1 list-[square] !ml-6 !my-0;
+}
+
+.case-studies .their-goals ul {
+    @apply xl:!columns-1 2xl:!columns-2 ml-7 p-0 list-disc;
+}
+
+.case-studies .their-goals ul > li {
+    @apply pr-5 3xl:pr-2;
+}
+
+.case-studies p {
+    @apply !block !whitespace-normal !text-wrap;
+}
+
+.case-studies p+p {
+    @apply mt-5;
+}
+
+.case-studies .size-full {
+    @apply 2xl:max-w-[60%] mx-auto;
+}
+
+.case-studies figure {
+    @apply !w-full my-5;
+}
+
+.case-studies figure {
+    @apply mx-auto !w-full xl:!w-11/12 my-10;
+}
+
+.case-studies figure > img.size-full {
+    @apply !w-full !z-0 mx-auto;
+}
+
+.case-studies figure > figcaption {
+    @apply text-left 2xl:mx-auto 2xl:max-w-[60%] text-_1424 mt-3 font-poppins;
+}
+
+.case-studies strong, .case-studies b {
+    @apply !font-bold;
+}
+
+.case-studies h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.case-studies div.gatsby-image-wrapper {
+    width: inherit;
+    height: inherit;
+}
+
+.case-studies .has-table-content table {
+    @apply my-5 !w-full;
+}
+
+.case-studies .has-table-content table td {
+    @apply !w-auto align-top pr-8;
+}
+
+.case-studies .has-table-content table img {
+    @apply min-w-[258px] !h-auto !min-h-[258px];
+}
+
+.case-studies .img-flex {
+    @apply flex flex-col gap-x-2 1440:flex-row;
+}
+
+.case-studies .has-table-content table td .img-flex > img {
+    @apply !w-6/12;
+}
+
+#case_study_result_content div.flex {
+    @apply flex-col items-center sm:flex-row;
+}

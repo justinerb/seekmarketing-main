@@ -1,0 +1,23 @@
+.locations-inner-content {
+    @apply relative;
+}
+
+.locations-inner-content p+ul {
+    @apply list-disc list-outside w-auto text-left mx-[7%] py-[3%];
+}
+
+.locations-inner-content p a {
+    @apply underline;
+}
+
+.locations-inner-content p+p {
+    margin: revert;
+}
+
+.locations-inner-content p+p:last-child {
+    margin-bottom: 0;
+}
+
+.locations-inner-content .swiper-content-center > .swiper-wrapper {
+    @apply justify-center;
+}
